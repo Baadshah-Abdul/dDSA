@@ -32,22 +32,22 @@ class Container<T> {
 public class genericContainer {
     public static void main(String[] args) {
         
-        Container<String> courseContainer = new Container<>();
-        courseContainer.add("Java Programming");
-        courseContainer.add("Operating Systems");
-        courseContainer.add("Database Systems");
+        Container<String> course = new Container<>();
+        course.add("Java Programming");
+        course.add("Operating Systems");
+        course.add("Database Systems");
 
-        System.out.println("Courses (" + courseContainer.size() + " items):");
-        courseContainer.display();
+        System.out.println("Courses: ");
+        course.display();
         System.out.println(); 
 
-        Container<Integer> markContainer = new Container<>();
-        markContainer.add(85);
-        markContainer.add(70);
-        markContainer.add(92);
+        Container<Integer> mark = new Container<>();
+        mark.add(85);
+        mark.add(70);
+        mark.add(92);
 
-        System.out.println("Marks (" + markContainer.size() + " items):");
-        markContainer.display();
+        System.out.println("Marks:");
+        mark.display();
         
     }
 }

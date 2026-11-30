@@ -1,13 +1,14 @@
-import java.util.HashMap;
-import java.util.Map;
 import java.util.Scanner;
+import java.util.Map;
+import java.util.HashMap;
+
 
 public class wordCount {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter: ");
-        String text = scanner.nextLine();
+        String text = sc.nextLine();
 
         String[] words = text.trim().split("\\s+");
 
@@ -39,7 +40,6 @@ public class wordCount {
             }
         }
         System.out.println("Most frequent word: " + mostFrequentWord + "  "+ max + " times");
-
-        scanner.close();
+        sc.close();
     }
 }
