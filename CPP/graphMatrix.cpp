@@ -11,11 +11,13 @@ void bfs(int start, int n)
     int front = 0, rear = 0;
 
     visited[start] = 1;
-    q[rear++] = start;
+    q[rear] = start;
+    rear++;
 
     while(front < rear )
     {
-        int u = q[front++];
+        int u = q[front];
+        front++;
         cout << u << " ";
 
         for(int v = 0; v <= n; v++)
@@ -23,7 +25,8 @@ void bfs(int start, int n)
             if(adj[u][v] == 1 && !visited[v])
             {
                 visited[v] = 1;
-                q[rear++] = v;
+                q[rear] = v;
+                rear++;
             }
         }
     }
