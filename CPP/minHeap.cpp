@@ -23,7 +23,7 @@ class minheap
     {
         while(true)
         {
-            int lc = 2*1 + 1, rc = 2*i + 2;
+            int lc = 2*i + 1, rc = 2*i + 2;
             int smallest = i;
             if(lc < size && arr[lc] < arr[smallest])
                 smallest = lc;
@@ -51,7 +51,7 @@ public:
         for(int i = 0; i < n; i++)
             arr[i] = a[i];
         size = n;
-        for(int i = 0; i < n; i++)
+        for(int i = n/2 - 1; i >= 0; i--)
             siftdown(i);
     }
 
@@ -76,7 +76,8 @@ public:
         }
         arr[0] = arr[size -1];
         size--;
-        siftdown(size -1);
+        if(size > 0)
+            siftdown(0);
     }
 
     bool empty()
