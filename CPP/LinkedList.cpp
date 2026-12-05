@@ -55,7 +55,6 @@ public:
         front->next = root;
         root = front;
         size++;
-
     }
 
 
